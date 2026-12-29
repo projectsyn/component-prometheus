@@ -17,7 +17,7 @@ jobs:
           - lint_adoc
           - lint_editorconfig
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Run ${{ matrix.command }}
         run: make ${{ matrix.command }}
   test:
@@ -54,7 +54,7 @@ jobs:
       run:
         working-directory: ${{ env.COMPONENT_NAME }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           path: ${{ env.COMPONENT_NAME }}
       - name: Compile component
@@ -93,7 +93,7 @@ jobs:
       run:
         working-directory: ${{ env.COMPONENT_NAME }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           path: ${{ env.COMPONENT_NAME }}
       - name: Golden diff
