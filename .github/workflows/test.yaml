@@ -48,6 +48,7 @@ jobs:
           - kubernetes_1.34
           - kubernetes_1.35
           - kubernetes_1.36
+          - kubernetes_1.37
           - team-routing
           - remote-write
     defaults:
@@ -87,6 +88,7 @@ jobs:
           - kubernetes_1.34
           - kubernetes_1.35
           - kubernetes_1.36
+          - kubernetes_1.37
           - team-routing
           - remote-write
     defaults:

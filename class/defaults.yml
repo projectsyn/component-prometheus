@@ -58,6 +58,8 @@ parameters:
       "1.35": a4bfb4d4867bef9db56a168c60b11cc63b52f2dd
       # renovate: branch=release-0.17
       "1.36": d6d094d115093d81d3355bc970a93e4357d6ef05
+      # renovate: branch=release-0.19
+      "1.37": 799f3d73b5adf5758c3119c9201d9f417accb6d0
 
     namespaces: {}
 
